@@ -1,0 +1,26 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local-first runtime data — never commit personal library notes or routines
+*.local.json
+local-data/
+
+# Logs and temporary files
+*.log
+tmp/
+
+
+
+
+
+
+
+
+
+
+
